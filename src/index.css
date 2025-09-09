@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transition: background 0.5s;
+}
+
+body.light {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+.app-container {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+header p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+form input, form select  {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.1);
+  color: white;
+  outline: none;
+}
+ form select option{
+  background: white;
+  color: black;}
+
+form input::placeholder {
+  color: rgba(255, 255, 255, 0.932);
+}
+
+form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6a5acd, #ff69b4);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  transform: scale(1.05);
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.filters .left {
+  display: flex;
+  gap: 8px;
+}
+
+.filters button {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  border-radius: 20px;
+  padding: 5px 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filters button.active {
+  background: rgb(252, 252, 252);
+  color: black;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 12px;
+  font-weight: 500;
+  color: black;
+}
+
+.task.done span {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.task .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.task small {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 12px 0;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.search-bar {
+  margin-bottom: 12px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(12, 47, 143, 0.986);
+  color: rgb(255, 255, 255);
+  outline: none;
+}
+.app-header {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 20px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  color: white;
+}
+
+.app-header h1 {
+  font-size: 1.4rem;
+}
+
+.app-header nav {
+  display: flex;
+  gap: 15px;
+}
+
+.app-header nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.app-header nav a:hover {
+  color: #ffeb3b;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  color: white;
+  font-size: 0.9rem;
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+}
+
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+
+.login-form {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  text-align: center;
+  color: white;
+}
+
+.login-form h2 {
+  margin-bottom: 10px;
+}
+
+.login-form input {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+.login-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-form .error {
+  color: #ff5252;
+  font-size: 0.85rem;
+}
+
+.logout-btn {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+  color: red;
+  font-weight: bold;
+}
+#note{
+  color: black;
+  font-size: 13px;
+}
